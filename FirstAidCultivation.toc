@@ -1,0 +1,10 @@
+## Interface: 120100, 16001
+## Title: First Aid Cultivation
+## Notes: First Aid potion lines and Tauren Cultivation timer on world herb tooltips.
+## Author: SultonMRP, Cursor Grok
+## Version: 1.0.0
+## SavedVariables: FirstAidCultivationDB
+## Category-enUS: Professions
+## AllowLoadGameType: camelot, mainline
+
+FirstAidCultivation.lua
